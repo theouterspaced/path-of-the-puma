@@ -8,7 +8,7 @@ explore cusco around 1450 as a puma. follow the saphi to the great square, slip 
 
 wander freely or follow a circuit of 104 places in either direction. change the date and weather, take photographs, and compare the streets with a modern map. the field guide explains which parts of each scene come from surviving remains, written accounts, landscape or interpretation. the city uses metres, but no complete plan of cusco in 1450 survives.
 
-[project website](https://kevinmarx.org/path-of-the-puma.html) · [places and photographs](docs/places.md) · [historical sources](docs/references.md) · [player guide](docs/player-guide.txt)
+[project website](https://kevinmarx.org/path-of-the-puma/) · [places and photographs](docs/places.md) · [historical sources](docs/references.md) · [player guide](docs/player-guide.txt)
 
 ## build and play
 
