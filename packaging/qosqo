@@ -1,0 +1,27 @@
+#!/bin/sh
+# Inherit one nonblocking lock across exec. The kernel releases it on exit,
+# even after a crash. A second window can explore without writing progress.
+set -u
+game=/app/libexec/qosqo
+user_args=0
+for option in "$@"; do
+    case "$option" in
+        --) user_args=1 ;;
+        --guest|--safe-mode) if [ "$user_args" = 1 ]; then exec "$game" "$@"; fi ;;
+    esac
+done
+data="${XDG_DATA_HOME:-$HOME/.local/share}/qosqo"
+locked_game() {
+    /usr/bin/flock -n -E 75 9
+    case "$?" in
+        0) unset QOSQO_READ_ONLY ;;
+        75) export QOSQO_READ_ONLY=busy ;;
+        *) export QOSQO_READ_ONLY=storage ;;
+    esac
+    exec "$game" "$@"
+}
+if mkdir -p "$data"; then
+    locked_game "$@" 9>>"$data/.journey.lock"
+fi
+export QOSQO_READ_ONLY=storage
+exec "$game" "$@"

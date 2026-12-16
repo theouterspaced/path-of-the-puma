@@ -1,0 +1,6 @@
+#!/bin/sh
+# Verify the installed, read-only application without opening a window or
+# touching the player's settings, saved exploration or photographs.
+set -eu
+cd /app
+exec /usr/bin/sha256sum --check --strict share/doc/org.qosqo.Puma/SHA256SUMS

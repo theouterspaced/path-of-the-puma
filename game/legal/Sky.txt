@@ -1,0 +1,74 @@
+Sky and calendar
+
+The game uses Julian dates in 1450 and local apparent solar time. The
+Sun crosses the meridian at 12. The observing site is 13.51631 degrees
+south, 71.97878 degrees west, about 3,400 metres above sea level.
+The calendar is a modern reference for exploring the model.
+
+Select a date to move through the year. Each day follows the preceding
+one at midnight. After 31 December the year starts again at 1 January.
+Seasonal presets repeat a single day and night. They use 26 April,
+24 July, 20 October and 27 January, all near full moons. To make these
+four dates repeat smoothly, the game carries the small accumulated
+difference past midnight and eases it away during daylight.
+
+The calendar uses a level horizon and shows the times the centre of
+each body crosses it. Mountains and buildings affect the view in play.
+The positions of celestial bodies omit atmospheric refraction. For
+refraction in long views of the ground, see the Geography notice.
+Light levels, cloud, weather and the response of the landscape are
+artistic interpretations.
+
+Lunar eclipses
+Fred Espenak and Jean Meeus, Five Millennium Catalog of Lunar Eclipses,
+NASA/TP-2009-214173, entries 08320 and 08321. Eclipse predictions by
+Fred Espenak and Jean Meeus, NASA Goddard Space Flight Center.
+https://eclipse.gsfc.nasa.gov/LEcat5/LE1401-1500.html
+https://eclipse.gsfc.nasa.gov/LEcat5/LEcatkey.html
+
+The January eclipse reaches its maximum at about 19:38 on 27 January
+by the local solar clock. The catalogue gives 28 January in dynamical
+time. Totality lasts roughly from 19:03 to 20:12 locally. The July
+eclipse takes place below the horizon in Cusco. The model uses a
+circular shadow, with the published phase durations centred on maximum.
+Historical rotation rates and timings have uncertainties. The copper
+colour is illustrative. This game makes no claim about local weather,
+observers or interpretations of either eclipse in 1450.
+
+Sun, Moon and the five planets visible to the unaided eye
+Positions and angular sizes were calculated during production with PyEphem
+by Brandon Rhodes, which uses the XEphem astronomical routines by Elwood
+Downey. No PyEphem or XEphem code is included in the game runtime.
+https://rhodesmill.org/pyephem/
+
+Lunar surface
+NASA's Scientific Visualization Studio, Ernie Wright. CGI Moon Kit, 2019
+LROC Wide Angle Camera mosaic and laser altimetry. NASA, GSFC, Arizona
+State University and the Lunar Reconnaissance Orbiter instrument teams.
+https://svs.gsfc.nasa.gov/4720/
+Rotational elements from NASA / JPL NAIF, generic planetary constants
+kernel pck00011, including the IAU lunar pole model.
+https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+
+Bright stars
+Hoffleit D. and Warren W. H. Jr., Bright Star Catalogue, 5th Revised Ed.
+Preliminary version, Yale University Observatory. This work made use of
+data provided by HEASARC at NASA's Goddard Space Flight Center.
+https://heasarc.gsfc.nasa.gov/W3Browse/star-catalog/bsc5p.html
+The game applies catalog proper motions and astronomical precession.
+
+Milky Way
+NASA/Goddard Space Flight Center Scientific Visualization Studio.
+Ernie Wright, Deep Star Maps 2020. Gaia DR2, ESA/Gaia/DPAC.
+https://svs.gsfc.nasa.gov/4851/
+The game uses the faint background in celestial coordinates as a surface
+brightness field. It transforms the field to the historical equatorial
+frame. The individual motions of those faint stars are not modelled.
+This work has made use of data from the European Space Agency (ESA)
+mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia
+Data Processing and Analysis Consortium (DPAC,
+https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the
+DPAC has been provided by national institutions, in particular the
+institutions participating in the Gaia Multilateral Agreement.
+
+None of these institutions endorses this game.

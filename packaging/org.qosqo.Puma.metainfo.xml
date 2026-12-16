@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.qosqo.Puma</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-Qosqo AND MIT AND OFL-1.1 AND CC0-1.0 AND ODbL-1.0</project_license>
+  <name>Qosqo</name>
+  <summary>Roam the streets of Inka Cusco as a puma</summary>
+  <summary xml:lang="es">Recorre las calles del Cusco incaico como puma</summary>
+  <developer id="org.qosqo"><name>Qosqo</name></developer>
+  <description>
+    <p>Explore a reconstruction of Cusco around 1450 from just behind a puma. Follow the Saphi to the plaza, climb to the stoneworks at Saqsaywaman or slip through a courtyard door to find a hearth, pottery and a loom.</p>
+    <p xml:lang="es">Explora una reconstrucción del Cusco hacia 1450 desde la perspectiva de un puma. Sigue el Saphi hasta la plaza, sube a las obras de Saqsaywaman o cruza el patio de una casa para descubrir un fogón, cerámica y un telar.</p>
+    <p>Travel on foot or use the map to visit 104 places. A field guide in English and Spanish explains the evidence and the choices behind each scene. Compare the plan with modern Cusco, follow the changing light through the year and take photographs. Play offline with a keyboard and mouse or a gamepad.</p>
+    <p xml:lang="es">Avanza a pie o usa el mapa para visitar 104 lugares. Una guía en español e inglés explica las fuentes y las decisiones que dieron forma a cada escena. Compara el plano con el Cusco actual, observa cómo cambia la luz a lo largo del año y toma fotografías. Juega sin conexión con teclado y ratón o con un mando.</p>
+  </description>
+  <launchable type="desktop-id">org.qosqo.Puma.desktop</launchable>
+  <categories><category>Game</category><category>AdventureGame</category></categories>
+  <provides><binary>qosqo</binary><binary>qosqo-check</binary></provides>
+  <languages><lang percentage="100">en</lang><lang percentage="100">es</lang></languages>
+  <content_rating type="oars-1.1"/>
+  <supports><control>keyboard</control><control>pointing</control><control>gamepad</control></supports>
+  <releases>
+    <release version="1.1.0" date="2026-12-15">
+      <description>
+        <p>Start an optional walking circuit at any of the 104 stops. Choose a direction, follow the small map and resume where you left off. This release also corrects jumps on sloping ground and the Spanish caption for a single photograph.</p>
+        <p xml:lang="es">Inicia una ruta opcional en cualquiera de las 104 paradas. Elige el sentido, sigue el mapa pequeño y continúa desde donde te quedaste. Esta versión también corrige los saltos en pendiente y el texto en español al guardar una sola foto.</p>
+      </description>
+    </release>
+    <release version="1.0.0" date="2026-12-15">
+      <description>
+        <p>First Linux release of Qosqo. Explore Cusco and the surrounding hills in third person.</p>
+        <p xml:lang="es">Primera versión de Qosqo para Linux. Recorre el Cusco y las laderas cercanas en tercera persona.</p>
+      </description>
+    </release>
+  </releases>
+</component>

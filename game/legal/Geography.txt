@@ -1,0 +1,63 @@
+Geography and field notes
+
+Modern reference
+© OpenStreetMap contributors. Data available under the Open Database
+License (ODbL) 1.0. The Peru extract was distributed by Geofabrik.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://download.geofabrik.de/south-america/peru.html
+
+The optional comparison map uses a selection of ways from the Geofabrik
+Peru extract dated 12 December 2026 at 21:21:21 UTC. Coverage is incomplete,
+especially building footprints. Its labels and ground relief are for
+orientation. It is unsuitable for navigation or property surveys.
+
+The adapted OpenStreetMap databases are available under ODbL 1.0 at
+https://opendatacommons.org/licenses/odbl/1-0/ . The map is a Produced Work.
+Copies of both databases are installed with this notice. The data in
+osm-cusco-2026.json are grouped by style with local coordinates and selected
+names. In osm-labels-2026.json the order of each annotation is display name,
+east, south, angle in radians, minimum magnification and label style. Some
+names are shortened. For the equivalent source files see tools/today.json
+and game/data/today.json. The modern comparison sheet does not change
+historical buildings, water, ground profiles or travel destinations.
+
+Modern coordinates, alignments and relationships between standing remains
+informed the layout. The historical plan is an interpretation made for the
+game. Each unit in the model corresponds to a metre. East is positive X
+and south is positive Z. The origin is near today's Plaza de Armas at
+13.51631 degrees south and 71.97878 degrees west. Coordinates use a local
+approximation to a tangent plane.
+
+Relief
+SRTM data courtesy of the U.S. Geological Survey.
+Shuttle Radar Topography Mission, NASA and NGA. Mapzen Terrain Tiles.
+Skadi elevation tiles S14W072 and S14W073, via Registry of Open Data on AWS.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+The regional relief is based on modern elevation samples. The game models
+rivers, slopes, terraces, streets, building platforms and city ground by
+combining those samples with authored forms. Historical ground levels,
+widths, water courses and horizons are estimates.
+
+Distant skyline
+The eastern and western mountain views extend beyond the immediate
+basin. Their horizontal positions use WGS84 geodesic distances and
+bearings from the city centre. Apparent elevations of these far ridges
+use an effective Earth radius of seven sixths of the mean radius, a
+simple approximation for the bending of light through air near the
+ground. See the separate Sky notice for the astronomical model.
+
+The snow on the peaks, its lower limit and atmospheric visibility are
+illustrative. A sightline in the game is neither a historical survey nor
+evidence for a particular alignment. Compare José Alejandro Beltrán-
+Caballero, Agua y forma urbana en la América precolombina (2013),
+pp. 16 and 18–19, fig. 1. The views in the game were rendered from the
+terrain model. The photographs in the thesis are not reproduced here.
+https://upcommons.upc.edu/handle/2117/95148
+
+For sources on individual places and activities, open the field guide and
+choose a reference. The reconstruction notes explain the evidence labels.
+The model combines surviving evidence, later accounts and conjecture.
+No source or institution named here certifies the reconstruction.

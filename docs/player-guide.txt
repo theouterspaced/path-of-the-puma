@@ -1,0 +1,286 @@
+QOSQO
+Cusco around 1450    /    Cusco hacia 1450
+Linux x86-64  •  Flatpak  •  1.1.0  •  org.qosqo.Puma
+
+ENGLISH
+-------
+
+Qosqo lets you explore a reconstruction of the Inka capital as a puma.
+A playable interpretation cannot replace a lost plan of the city. Open
+the field guide for the evidence, assumptions and references behind each
+place. The optional PDF is a companion to the in-game guide.
+
+These instructions cover the downloadable release. For source builds,
+start with docs/build.md and docs/release.md. The installer and companion
+downloads are separate from the source repository. For a local build,
+verify its own checksum as described in docs/release.md.
+
+Installation
+
+1. You need an x86-64 Linux system with Flatpak. If Flatpak is missing,
+   follow the setup instructions for your distribution at
+   https://flatpak.org/setup/ and complete any requested restart.
+   Use a current graphics driver that supports OpenGL 3.3 or later.
+   Hardware acceleration is recommended. Tested with Flatpak 1.16.6.
+   The local bundle is unsigned and uses the Freedesktop 25.08 runtime.
+
+2. Save Qosqo-1.1.0-x86_64.flatpak. Open a terminal in the folder that
+   contains the download. To check for damage, run
+
+   sha256sum Qosqo-1.1.0-x86_64.flatpak
+
+   Compare all 64 letters and digits with the value on the download page
+   or in SHA256SUMS.txt. If they differ, download a fresh copy before
+   installing. A checksum checks file integrity. Install software only
+   from a source you trust.
+
+3. If the Freedesktop 25.08 runtime is missing from your user installation,
+   the following commands add Flathub for your account and fetch it.
+   Flatpak may also offer related graphics or language components.
+
+   flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+   flatpak install --user flathub org.freedesktop.Platform//25.08
+
+4. Install the local bundle for your account and start the game.
+
+   flatpak install --user ./Qosqo-1.1.0-x86_64.flatpak
+   flatpak run --user org.qosqo.Puma
+
+   You can also launch Qosqo from the applications menu. Keep a local
+   copy of the installer. After installation, playing requires no network
+   connection. The PDF, trail atlas, video and source are optional.
+
+Updating an earlier copy
+
+   Close Qosqo. Back up the folder under Save files below. To replace
+   the previous local bundle in your user installation, run
+
+   flatpak install --user --reinstall ./Qosqo-1.1.0-x86_64.flatpak
+
+   Start the game as in step 4. Version 1.1 reads progress from 1.0.
+
+If you used the smaller download parts
+
+   Put all parts of the Flatpak in a new empty folder. Keep their names.
+   In that folder run the two lines below, then resume at step 3 once
+   the checksum matches.
+
+   cat Qosqo-1.1.0-x86_64.flatpak.part??? > Qosqo-1.1.0-x86_64.flatpak
+   sha256sum Qosqo-1.1.0-x86_64.flatpak
+
+Checks and troubleshooting
+
+   flatpak info --user org.qosqo.Puma
+   flatpak run --user --command=qosqo-check org.qosqo.Puma
+
+   The second command runs an installation check. If Flatpak cannot find
+   the application, confirm that you installed it under the account you
+   are using. If Flatpak asks for a missing runtime, complete step 3.
+
+   Slow graphics? In Settings, open Display. Lower Edge smoothing, then
+   reduce 3D resolution. The Compact preset draws fewer distant objects.
+   The map and menus stay at the window resolution.
+
+   If a display setting prevents normal startup, try a temporary session
+   in a window with conservative graphics settings.
+
+   flatpak run --user org.qosqo.Puma -- --safe-mode
+
+   Safe mode leaves your normal settings and progress alone. It does
+   not save the walk. Your ordinary session resumes on the next launch.
+
+First walk
+
+   Choose Enter Cusco. Move with W A S D and look with the mouse. Try
+   Shift to sprint, Space to jump, Ctrl to prowl and F to call. F1 shows
+   your controls. Esc opens the pause menu. Press M for the map, J for
+   the field guide, P for photo mode and F12 to take a photograph.
+   Use the EN / ES switch on the title screen to change languages.
+
+   The game requests access to the display, graphics acceleration,
+   input devices for controllers and the desktop sound service. It runs
+   without network access or general access to your home directory.
+
+Optional trail
+
+   Explore freely or follow a circuit of all 104 stops. On the map (M),
+   press L or select the flag. On a controller press View, then LB.
+   Choose a starting point with the arrows or D-pad and reverse with X.
+   Press Enter or A to begin. Travel and start takes you to the selected
+   stop first. The gold line on the small map shows the way ahead.
+
+   Press H or D-pad down to hide or restore the interface. Reopen the
+   trail panel to resume or end the circuit. Ending it keeps your visits
+   and map pin. See pages 181–182 of the field guide for the stream jump.
+   You can also open Qosqo-Trail.html in a browser offline. Both tracks
+   are recorded game paths. They cannot guide a walk in present-day Cusco.
+
+Save files
+
+   Close the game before backing up the following folder. It contains
+   application settings and local data, including progress.
+
+   ~/.var/app/org.qosqo.Puma/
+
+   Progress is in data/qosqo/journey.json inside that folder. A previous
+   copy is kept in journey.bak after subsequent saves. Photographs are
+   PNG files in data/qosqo/photos. The in-game photo folder panel can
+   help you locate them.
+
+   The first normal window owns the save file until you close it. If a
+   second window says Saving off, return to the first one to continue
+   saving. Closing the first window does not transfer saving to the other.
+   Close both and reopen the game for a new session.
+
+Removal
+
+   flatpak uninstall --user org.qosqo.Puma
+
+   Leave application data in place if you want to resume after a later
+   reinstall. Back up the folder above before removing your saved data.
+
+ESPAÑOL
+-------
+
+En Qosqo puedes explorar, en la piel de un puma, una reconstrucción de
+la capital inka. No se conserva un plano completo de la ciudad de 1450.
+Abre la guía de campo para consultar las evidencias, las hipótesis y las
+fuentes de cada lugar. El PDF opcional complementa la guía del juego.
+
+Estas instrucciones se refieren a la versión descargable. Para compilar
+el juego, consulta docs/build.md y docs/release.md. El instalador y los
+materiales complementarios se distribuyen por separado. Para comprobar
+tu propia compilación, usa su suma de verificación según docs/release.md.
+
+Instalación
+
+1. Necesitas una computadora con Linux x86-64 y Flatpak. Si aún no tienes
+   Flatpak, consulta las instrucciones de tu distribución en
+   https://flatpak.org/setup/ y reinicia el equipo si se te indica.
+   Usa un controlador gráfico actualizado compatible con OpenGL 3.3 o
+   posterior. Se recomienda aceleración por hardware. Se probó con Flatpak
+   1.16.6. El paquete local no lleva firma y usa Freedesktop 25.08.
+
+2. Guarda Qosqo-1.1.0-x86_64.flatpak. Abre una terminal en la carpeta de
+   descarga y verifica la integridad del archivo.
+
+   sha256sum Qosqo-1.1.0-x86_64.flatpak
+
+   Compara los 64 caracteres con el valor de la página de descarga o de
+   SHA256SUMS.txt. Si no coinciden, vuelve a descargar el archivo antes de
+   instalarlo. La suma de comprobación permite detectar daños. Instala
+   software solo si confías en su procedencia.
+
+3. Si te falta el entorno de ejecución de Freedesktop 25.08 para tu
+   usuario, añade Flathub a tu cuenta y descarga el entorno con estos
+   comandos. Flatpak también puede ofrecerte componentes gráficos o de
+   idiomas.
+
+   flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+   flatpak install --user flathub org.freedesktop.Platform//25.08
+
+4. Instala el paquete local para tu usuario e inicia el juego.
+
+   flatpak install --user ./Qosqo-1.1.0-x86_64.flatpak
+   flatpak run --user org.qosqo.Puma
+
+   También puedes abrir Qosqo desde el menú de aplicaciones. Conserva una
+   copia local del instalador. Una vez instalado, puedes jugar sin conexión.
+   El PDF, el atlas de la ruta, el video y el código son opcionales.
+
+Actualizar una versión anterior
+
+   Cierra Qosqo. Haz una copia de seguridad de la carpeta indicada
+   en Partidas guardadas. Para sustituir la versión local instalada
+   en tu cuenta, ejecuta
+
+   flatpak install --user --reinstall ./Qosqo-1.1.0-x86_64.flatpak
+
+   Inicia el juego como en el paso 4. La versión 1.1 lee las partidas
+   guardadas en la versión 1.0.
+
+Si descargaste el paquete por partes
+
+   Coloca todas las partes del Flatpak en una carpeta vacía sin cambiar
+   sus nombres. Ejecuta las dos líneas siguientes en esa carpeta y verifica
+   que el valor coincida antes de continuar con el paso 3.
+
+   cat Qosqo-1.1.0-x86_64.flatpak.part??? > Qosqo-1.1.0-x86_64.flatpak
+   sha256sum Qosqo-1.1.0-x86_64.flatpak
+
+Comprobación y ayuda
+
+   flatpak info --user org.qosqo.Puma
+   flatpak run --user --command=qosqo-check org.qosqo.Puma
+
+   El segundo comando comprueba la instalación. Si Flatpak no encuentra
+   la aplicación, comprueba que la hayas instalado con la cuenta que usas
+   ahora. Si falta el entorno de ejecución, sigue el paso 3.
+
+   Si el juego va lento, entra en Ajustes y abre Pantalla. Reduce primero
+   Suavizado de bordes y luego Resolución 3D. La calidad Compacta dibuja
+   menos objetos lejanos. El mapa y los menús conservan la resolución de
+   la ventana.
+
+   Si algún ajuste impide el inicio normal, prueba una sesión temporal
+   en ventana con una configuración gráfica de bajo consumo.
+
+   flatpak run --user org.qosqo.Puma -- --safe-mode
+
+   El modo seguro conserva intactos tus ajustes y tu progreso habituales.
+   El paseo temporal no se guarda. Al abrir de nuevo el juego recuperarás
+   tu sesión habitual.
+
+Primer paseo
+
+   Elige Entrar en Cusco. Muévete con W A S D y mira alrededor con el
+   ratón. Usa Mayús para correr, Espacio para saltar, Ctrl para acechar
+   y F para llamar. F1 muestra tus controles. Esc abre el menú de pausa.
+   Pulsa M para el mapa, J para la guía de campo, P para el modo foto y
+   F12 para tomar una fotografía. Cambia de idioma con el selector EN / ES
+   del menú principal.
+
+   El juego pide acceso a la pantalla, la aceleración gráfica, los
+   dispositivos de entrada para mandos y el servicio de sonido del
+   escritorio. Funciona sin acceso a la red ni acceso general a tu
+   carpeta personal.
+
+Ruta opcional
+
+   Explora a tu ritmo o recorre las 104 paradas de la ruta. Abre el mapa
+   con M y pulsa L o elige la bandera. Con un mando pulsa View y luego LB.
+   Elige la salida con las flechas o la cruceta. Pulsa X para invertir el
+   sentido e Intro o A para empezar. Viajar e iniciar te lleva primero a
+   la salida elegida. Sigue la línea dorada del mapa pequeño.
+
+   Pulsa H o la flecha hacia abajo de la cruceta para ocultar o mostrar
+   la interfaz. Vuelve a abrir la ruta para continuarla o dejarla. Tus
+   visitas y la marca del mapa se conservan. Consulta las páginas 181–182
+   de la guía para saltar el arroyo. También puedes abrir Qosqo-Trail.html
+   en un navegador sin conexión. Ambos recorridos se grabaron en el juego.
+   No sirven para desplazarse por el Cusco actual.
+
+Partidas guardadas
+
+   Cierra el juego antes de hacer una copia de seguridad de la siguiente
+   carpeta. Incluye los ajustes de la aplicación y el progreso local.
+
+   ~/.var/app/org.qosqo.Puma/
+
+   Dentro de esa carpeta, data/qosqo/journey.json contiene tu progreso.
+   Después de guardar varias veces queda una copia anterior en journey.bak.
+   Las fotografías son archivos PNG en data/qosqo/photos. En el juego,
+   el panel Carpeta de fotos te ayuda a encontrarlas.
+
+   Solo la primera ventana normal guarda el progreso. Si una segunda
+   ventana indica Sin guardar, vuelve a la primera para seguir guardando.
+   Cerrar la primera no transfiere esa función a la segunda. Cierra ambas
+   y vuelve a abrir el juego para iniciar otra sesión.
+
+Desinstalación
+
+   flatpak uninstall --user org.qosqo.Puma
+
+   Conserva los datos de la aplicación si deseas continuar tu partida al
+   reinstalarla. Antes de eliminar tus datos, haz una copia de seguridad de
+   la carpeta indicada arriba.

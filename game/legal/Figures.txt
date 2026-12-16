@@ -1,0 +1,19 @@
+Human figures
+The heads, hands, feet and exposed limbs are adapted from the MakeHuman HM08
+base mesh and its body shape targets. Younger faces use local displacements
+from the child shape targets. These assets were explicitly
+released under Creative Commons Zero 1.0 Universal in September 2020.
+
+https://www.makehumancommunity.org
+https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.ASSETS.md
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The source asset notices name the following authors and rights holders.
+Copyright (C) 2014 Manuel Bastioni
+Copyright (C) 2020 Data Collection AB, https://www.datacollection.se
+Copyright (C) 2020 Joel Palmius
+Copyright (C) 2020 Jonas Hauquier
+
+The surface colors, hair, clothing, sandals, adornment, simplified meshes,
+animation, movement and other details are new design work for Qosqo.
+No MakeHuman program code is included in the game.

@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Qosqo
+GenericName=Historical exploration game
+GenericName[es]=Juego de exploración histórica
+Comment=Roam Inka Cusco as a puma around 1450
+Comment[es]=Recorre el Cusco incaico como puma hacia 1450
+Exec=qosqo
+Icon=org.qosqo.Puma
+Terminal=false
+Categories=Game;AdventureGame;
+Keywords=Cusco;Cuzco;Puma;Andes;Inka;Inca;Peru;Perú;Qosqo;Exploration;
+StartupNotify=true
+StartupWMClass=Qosqo
+PrefersNonDefaultGPU=true

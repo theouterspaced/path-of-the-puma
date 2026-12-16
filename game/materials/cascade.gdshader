@@ -1,0 +1,81 @@
+shader_type spatial;
+render_mode unshaded,cull_disabled,shadows_disabled,depth_draw_never;
+uniform vec4 rows[124];
+uniform int start;
+uniform float fraction=1.;
+uniform float dt=.016667;
+uniform float light=1.;
+uniform sampler2D cloud:repeat_enable,filter_linear_mipmap;
+varying vec4 detail;
+varying vec2 stream;
+varying float floor_y;
+
+void vertex() {
+ float theta=VERTEX.x;
+ int k=int(round(VERTEX.y));
+ int s=((start+k)%31)*4;
+ int p=(k<30)?(s+4)%124:s;
+ vec4 origin=mix(rows[p],rows[s],fraction);
+ vec4 reception=mix(rows[p+1],rows[s+1],fraction);
+ vec4 spine=mix(rows[p+2],rows[s+2],fraction);
+ vec4 momentum=mix(rows[p+3],rows[s+3],fraction);
+ float when=momentum.w;
+ float age=float(k)*dt;
+ float trace=sin(theta*7.0-when*6.1)*.31+cos(theta*13.+when*9.12)*.26;
+ trace+=.245*cos(theta*3.+1.31)+.185*sin(5.*theta+when*7.31);
+ float drift=sin(theta*4.+when*3.87)*.31+.28*sin(theta*7.-when*5.19);
+ vec3 lateral=cross(reception.xyz,spine.xyz);
+ vec3 side=cos(theta)*lateral+sin(theta)*spine.xyz;
+ float speed=spine.w;
+ float lift=(.049+.028*speed)*(.706+drift*.816);
+ vec3 pos=origin.xyz+side*(origin.w*.702);
+ // The ridge of the spine divides the fall. A thin film runs over
+ // the sloping sides before falling clear in narrow ribbons.
+ float c=cos(theta);
+ float az=sin(theta);
+ float time=1.-exp(-12.1*age);
+ float fan=c*inversesqrt(c*c+.286);
+ float push=.829+.081*speed;
+ float cross_distance=(.131*time+age*.208)*push*(1.+.283*trace);
+ float along_distance=(.016*time+age*.231)*push*(1.+.514*drift);
+ pos+=lateral*(fan*cross_distance)+spine.xyz*(az*along_distance);
+ pos+=reception.xyz*lift*age+momentum.xyz*(age*.541+time*.016);
+ pos.y-=4.905*age*age;
+ VERTEX=pos;
+ floor_y=pos.y;
+ detail=vec4(age,reception.w,trace,when);
+ stream=vec2(theta*.159154943,age);
+}
+void fragment() {
+ vec3 tangent=cross(dFdx(VERTEX),dFdy(VERTEX));
+ vec3 normal=tangent/max(.0000001,length(tangent));
+ float edge=clamp(1.-abs(dot(normal,VIEW)),.0,1.);
+ float age=detail.x;
+ float now=detail.w;
+ float power=detail.y;
+ float bend=detail.z;
+ float life=age/(.28+power*.127);
+ vec2 field=vec2(cos(TAU*stream.x),sin(TAU*stream.x));
+ vec2 n=vec2(now*.934,-now*.314);
+ vec4 a=texture(cloud,field*.854+n);
+ vec4 b=texture(cloud,field*2.53+n*2.+(a.xz-.43)*.087);
+ float gap=a.g*.479+.432*b.z+(.5+.5*bend)*.185;
+ float along=abs(field.x);
+ float narrow=.128*(1.-smoothstep(.213,.786,along));
+ float cutoff=.228+narrow+.411*smoothstep(.0,.646,life)+.12*life;
+ float broken=.086*cos(stream.x*TAU*15.+now*11.6)+.062*sin(stream.x*TAU*23.-now*9.7);
+ gap+=broken;
+ float thickness=smoothstep(cutoff-.041,cutoff+.082,gap);
+ float mask=smoothstep(.026,.067,floor_y)*(1.-smoothstep(.68,1.,life));
+ float flood=smoothstep(.0,.58,power);
+ mask*=smoothstep(.026,.193,power)*(.411+.589*flood);
+ mask*=thickness*(1.-.77*smoothstep(.0,.193,age)*(1.-smoothstep(.0,.49,along)));
+ float froth=smoothstep(.55,.834,a.r*.39+b.g*.71);
+ float gloss=clamp(.239+.549*edge+.293*froth+.173*b.z,.0,1.);
+ vec3 c=mix(vec3(.181,.268,.294),vec3(.805,.914,.976),gloss);
+ float spec=smoothstep(.696,.934,b.z*.57+.431*a.b+edge*.183);
+ c+=spec*.316;
+ float shift=smoothstep(.326,.618,length(VERTEX));
+ ALBEDO=c*(.117+.889*light);
+ ALPHA=mask*shift*(.287+.175*froth+.19*edge+.17*spec);
+}

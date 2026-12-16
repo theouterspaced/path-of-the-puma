@@ -1,0 +1,26 @@
+Qosqo   •   Path of the Puma   /   El camino del puma
+Linux 1.1.0
+
+This copy and its editable project were prepared for the recipient.
+The identifier LicenseRef-Qosqo in the application metadata refers to
+the original game material. No public licence for that material has
+been selected in this delivery.
+
+Third-party works retain their own terms. The following files accompany
+both the project and its Linux bundle.
+
+Godot-LICENSE.txt and Godot-COPYRIGHT.txt
+  The engine and notices for libraries incorporated into it.
+Cinzel-OFL.txt and Manrope-OFL.txt
+  The typefaces, each distributed under the SIL Open Font License.
+Figures.txt and Surfaces.txt
+  CC0 source geometry and surface samples.
+Geography.txt
+  Terrain credits and terms for the modern OpenStreetMap comparison,
+  including the two adapted databases available under ODbL 1.0.
+Sky.txt
+  The astronomical model, sources and credits.
+
+Nothing here changes the permissions that apply to the recipient or
+to third-party material. Research citations identify sources. They
+do not imply endorsement by the authors or institutions.

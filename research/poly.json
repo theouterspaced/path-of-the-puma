@@ -1,0 +1,112 @@
+{
+  "bark_brown_01": {
+    "name": "Bark Brown 01",
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "clay_plaster": {
+    "name": "Clay Plaster",
+    "authors": [
+      "Amal Kumar"
+    ]
+  },
+  "dense_sand": {
+    "name": "Dense Sand",
+    "authors": [
+      "Dimitrios Savva"
+    ]
+  },
+  "dry_river_pebbles": {
+    "name": "Dry River Pebbles",
+    "authors": [
+      "Amal Kumar"
+    ]
+  },
+  "farm_soil": {
+    "name": "Farm Soil",
+    "authors": [
+      "Amal Kumar"
+    ]
+  },
+  "grass_path_3": {
+    "name": "Grass Path 3",
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "grey_plaster_03": {
+    "name": "Grey Plaster 03",
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "grey_stone_path": {
+    "name": "Grey Stone Path",
+    "authors": [
+      "Amal Kumar"
+    ]
+  },
+  "reed_roof_04": {
+    "name": "Reed Roof 04",
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "rock_01": {
+    "name": "Rock 01",
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "rock_08": {
+    "name": "Rock 08",
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "rock_face_04": {
+    "name": "Rock Face 04",
+    "authors": [
+      "Dimitrios Savva"
+    ]
+  },
+  "rock_wall_04": {
+    "name": "Rock Wall 04",
+    "authors": [
+      "Dario Barresi",
+      "Charlotte Baglioni"
+    ]
+  },
+  "rough_plaster_03": {
+    "name": "Rough Plaster 03",
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "rough_wood": {
+    "name": "Rough Wood",
+    "authors": [
+      "Rob Tuytel"
+    ]
+  },
+  "sparse_grass": {
+    "name": "Sparse Grass",
+    "authors": [
+      "Amal Kumar"
+    ]
+  },
+  "thatch_roof_angled": {
+    "name": "Thatch Roof Angled",
+    "authors": [
+      "Rob Tuytel",
+      "Dimitrios Savva"
+    ]
+  },
+  "withered_grass": {
+    "name": "Withered Grass",
+    "authors": [
+      "Charlotte Baglioni"
+    ]
+  }
+}
